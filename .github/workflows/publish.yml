@@ -1,11 +1,14 @@
 ---
 name: Container / Documentation Publish
 
+# Push-triggered publish disabled: quartopub publishing ends 2026-12-31 and
+# GitHub Pages hit size limits. Render locally (./render.sh -q) until a new
+# host is chosen. Manual dispatch still runs (and publishes) on demand.
 "on":
   workflow_dispatch:
-  push:
-    branches:
-      - main
+  # push:
+  #   branches:
+  #     - main
 
 jobs:
   # JOB to run change detection
