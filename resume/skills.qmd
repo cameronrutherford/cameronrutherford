@@ -1,0 +1,5 @@
+# Skills
+
+- **Infra:** Kubernetes (k0s, EKS), ArgoCD, OpenTofu/Terraform, Redfish, InfiniBand, Slurm, PBS, AWS
+- **Observability:** VictoriaMetrics, Prometheus, Grafana, ClickHouse, Kafka, PagerDuty, OpenTelemetry
+- **Languages:** C++, CUDA, HIP, MPI, Rust, Python, Go, Bash; Spack, CMake, GitLab/GitHub CI

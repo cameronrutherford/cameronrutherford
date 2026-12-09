@@ -1,0 +1,45 @@
+---
+format: onepager-pdf
+---
+
+# Experience
+
+### SDE II, Platform (prev. SRE), IREN (San Francisco, CA): 2026 - Present
+
+- Provisioned bare-metal k0s GPU clusters via Redfish; co-built k0rdent multi-site control plane
+- Built Rust Redfish collector for fan + power telemetry: 2,500+ GPU servers, 4 vendors, into ClickHouse
+- Migrated alerting to PagerDuty (VictoriaMetrics/Alertmanager) w/ CI rule linting + e2e paging tests
+- Shipped syslog to ClickHouse logging (~10k msg/min, Kafka rail); durability drill showed zero data loss
+- Root-caused InfiniBand fabric-manager (UFM) API hang; led its zero-loss migration, cutover + COE
+- Built Microsoft GPU-hour SLA calculator (Rust/Postgres); matched Finance to the decimal, SOX evidence
+- Automated release chain (build, Trivy scan + CVE auto-fix, ArgoCD GitOps pin): 15+ unattended releases
+- Authored dev/prod-split RFC + pilot; deployed vendor AIOps platform to prod; SDE hiring interviewer
+
+### SysDE, Amazon Center for Quantum Computing (San Francisco, CA): 2025 - 2026
+
+- Sole administrator of 5 production HPC clusters across 3 AWS regions: OS images, identity, VPC, GPUs
+- Engineered SSO (Cognito + Federate/Midway + CDK ALB) for passwordless auth replacing OpenLDAP
+- Built deploy/test framework validating MPI performance to 256 nodes (16k cores) on EFA
+- Reduced CI builds from 1h20m to 15m through Spack caching; prototyped ECR as OCI storage
+- Diversified Ubuntu AMIs to cut load times from 20m to <5m, adding support for all AWS GPU types
+
+### HPC Operations Team Lead (~10 staff), Pacific Northwest National Laboratory (Virtual): 2024
+
+- Established documentation standards enabling self-service for researchers, reducing support tickets
+
+### Software Engineer I/II/III, Pacific Northwest National Laboratory (Virtual): 2021 - 2024
+
+- Deployed CI/CD [x86_64/amd64/ppc64le] x [AMD/NVIDIA] w/ Spack buildcache across 4 national labs
+- Built MLOps offering: tutorials, containerization (Singularity/Apptainer), Jupyter, Open OnDemand
+- Developed open-source MLflow platform saving $200k/year vs. commercial WandB contracts
+- Led Privacy Preserving ML project to explore FHE, FL, DP and SMC applications in PNNL mission space
+
+### Adjunct Professor, CISC Department, Fordham (Manhattan, NY): 2024
+- Taught CISC2200 for Fall '24 Semester. Updated Syllabus from C++17 to C++23 w/ devcontainer support
+
+### Tech Student 4, Pacific Northwest National Laboratory (Virtual): 2020
+- Deployed C++ / RAJA MDS linear algebra kernels in HiOp as well as designing unit tests for CUDA / HIP
+
+{{< include skills.qmd >}}
+{{< include education.qmd >}}
+{{< include other.qmd >}}

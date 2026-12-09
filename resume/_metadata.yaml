@@ -1,0 +1,19 @@
+---
+title: GPU / HPC Infrastructure Engineer
+name: Cameron Rutherford
+summary: >-
+  Infrastructure engineer with 6+ years running GPU and HPC systems end to
+  end, from bare-metal bring-up through scheduling, observability and handoff
+  to users. Currently on IREN's Platform Engineering team, taking AI-cloud GPU
+  fleets (thousands of servers, multiple sites) from cabled hardware to
+  provisioned, monitored, customer-ready clusters. Previously sole
+  administrator of 5 production HPC clusters at AWS, and HPC/CI lead at PNNL
+  enabling first-of-their-kind exascale workflows with NVIDIA and AMD.
+contact:
+  location: San Francisco, CA
+  phone: (509) 218-1818
+  email: cameron.rutherford@me.com
+portfolio:
+  # yamllint disable-line rule:line-length
+  linkedin: \href{https://www.linkedin.com/in/robert-c-rutherford/}{Robert C Rutherford}
+  github: \href{https://github.com/cameronrutherford}{cameronrutherford}

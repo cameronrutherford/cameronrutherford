@@ -2,3 +2,4 @@
 project:
   render:
     - "resume/onepager_resume.qmd"
+    - "resume/full_resume.qmd"

@@ -1,0 +1,150 @@
+---
+format: onepager-pdf
+---
+
+# Experience
+
+### Software Development Engineer II, Platform, IREN (San Francisco, CA): Oct 2026 - Present
+
+- Co-built k0rdent multi-site GPU cloud control plane on EKS; OpenTofu plans + policy gates in MRs
+- Provisioned bare-metal k0s clusters via Redfish virtual-media autoinstall; runbooked roll failures
+- Migrated alerting to PagerDuty (VictoriaMetrics/Alertmanager) w/ CI rule linting + live e2e paging tests
+- Shipped syslog to ClickHouse logging (~10k msg/min, Kafka rail); durability drill showed zero data loss
+- Led zero-loss cutover of the InfiniBand fabric-manager (UFM) multitenant API; authored COE
+- Built Trivy CVE auto-fix + hands-free release chain (tag, build, scan, ArgoCD GitOps pin)
+- Root-caused control-plane incidents (ENI rotation vs. egress proxy, Tailscale route race) + SSO outage
+- Deployed vendor AIOps platform to prod (Postgres/PgBouncer, OpenBao, Pomerium); L2 on-call rotation
+
+### Service Reliability Engineer, DevOps, IREN (San Francisco, CA): Jun 2026 - Sep 2026
+
+- Built Rust Redfish collector for fan + power telemetry: 2,500+ GPU servers, 4 vendors, into ClickHouse
+- Root-caused UFM API startup hang (blocking threads starving tokio workers); added boot-smoke CI gate
+- Built Microsoft GPU-hour SLA calculator (Rust/Postgres): unattended Jira-to-report, matched Finance
+- Authored dev/prod-split RFC; hardened deploy bot (15+ unattended releases); 246-repo CI audit
+- Closed alerting gaps: dead-man's switch, KubeVirt guest-FS monitoring (16k+ series), stale CronJobs
+
+### System Development Engineer, AWS Quantum Computing (San Francisco, CA): 2025 - 2026
+
+- Sole administrator of 5 production HPC clusters across 3 AWS regions: OS images, identity, VPC, GPUs
+- Engineered SSO (Cognito + Federate/Midway + CDK ALB) for passwordless auth replacing OpenLDAP
+- Validated MPI to 256 nodes (16k cores) on Graviton + EFA; built OpenMPI 5 w/ GCC 14 + libfabric
+- Cut CI builds from 1h20m to 15m via Spack caching; 12 upstream PRs to Spack + awslabs/palace
+- Diversified Ubuntu AMIs to cut load times from 20m to <5m, adding support for all AWS GPU types
+- Fixed slapd FD exhaustion at 1000+ connections, PBS bootstrap races and dual-NIC routing conflicts
+- Tuned FSx for Lustre throughput + compression; led security review of the 36-commit SOCA fork
+
+### HPC Operations Team Lead (~10 staff), Pacific Northwest National Laboratory (Virtual): 2024
+
+- Led team supporting PNNL's HPC clusters (Deception, Marianas, Constance) for 2,000+ researchers
+- Established Diataxis documentation standards enabling self-service, reducing support tickets
+
+### Software Engineer I/II/III, Research Computing, PNNL (Virtual): 2021 - 2024
+
+- Scaled ExaSGD C++/MPI stack to Frontier (Top500 #1, AMD MI250X) and Summit (NVIDIA V100)
+- Led ExaSGD software stack + CI/CD across PNNL, LLNL, ORNL, NREL on [x86_64/ppc64le] x [AMD/NVIDIA]
+- Optimized CUDA/HIP/RAJA sparse linear algebra for the HiOp GPU solver; benchmarked MPI collectives
+- Tested E3SM aerosol code (haero) through its Fortran to C++/Kokkos GPU port via CI/CD
+- Developed open-source MLflow platform saving $200k/year vs. commercial WandB contracts
+- Built MLOps offering + lab-wide tutorials: Apptainer, Jupyter, Open OnDemand, JAX, Qiskit
+- Led Privacy Preserving ML project (FHE, FL, DP, SMC); upskilled C2QA scientists on IBM Quantum
+- Helped secure $30M+ follow-on funding (ExaGO/E3SM); PNNL Outstanding Performance Award '21, '22
+
+### Post-Bachelors Research Associate, PNNL (Kirkland, WA): 2020 - 2021
+
+- Continued ExaGO/HiOp GPU work; began RL and community-detection research on complex networks
+
+### Technical Intern, PNNL (Virtual): 2020
+
+- Deployed C++/RAJA linear algebra kernels in HiOp (LLNL/hiop) with CUDA/HIP unit tests
+
+### IT Intern, Mac Management, Keysight Technologies (Colorado Springs, CO): 2018
+
+- Piloted JAMF + Microsoft Intune integration for unified Mac device management across vendors
+
+# Teaching & Mentoring
+
+### Adjunct Professor, CISC Department, Fordham (Manhattan, NY): 2024
+- Taught CISC2200 for Fall '24 Semester. Updated Syllabus from C++17 to C++23 w/ devcontainer support
+
+### Mentor, Minds Matter Bay Area: 2025 - Present
+- Three-year mentorship of high-school students through college access, tackling undermatching
+
+### HPC Mentor, Sustainable Horizons Institute: 2022 - 2023
+- Mentored 2 students on HPC profiling and AI integration on AWS for ExaSGD
+
+### Mathematics Tutor + Calculus III Grader, Whitworth University (Spokane, WA): 2017, 2019
+### Basketball Coach, Sydney Grammar School (Sydney, AUS): 2015 - 2016
+
+```{=latex}
+\bigskip
+```
+
+# Skills
+
+```{=html}
+<table>
+    <thead>
+        <tr>
+            <th> <b> Infrastructure </b> </th>
+            <th> <b> Observability </b> </th>
+            <th> <b> HPC / C++ </b> </th>
+            <th> <b> Python / ML </b> </th>
+            <th> <b> Other </b> </th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+            <td>
+                <p> Kubernetes, EKS </p>
+                <p> ArgoCD, OpenTofu </p>
+                <p> AWS, Redfish </p>
+                <p> InfiniBand, UFM </p>
+            </td>
+            <td>
+                <p> VictoriaMetrics </p>
+                <p> Grafana, PagerDuty </p>
+                <p> ClickHouse, Kafka </p>
+                <p> OpenTelemetry </p>
+            </td>
+            <td>
+                <p> CUDA, HIP, MPI </p>
+                <p> Slurm, PBS, LSF </p>
+                <p> Spack, CMake </p>
+                <p> RAJA, Kokkos </p>
+            </td>
+            <td>
+                <p> torch, JAX, pyg </p>
+                <p> LLMs, RL, GNNs </p>
+                <p> FL, DP, SMC </p>
+                <p> mpi4py, pybind11 </p>
+            </td>
+            <td>
+                <p> Rust, Go, Bash </p>
+                <p> GitLab/GitHub CI </p>
+                <p> Containers </p>
+                <p> Qiskit </p>
+            </td>
+        </tr>
+    </tbody>
+</table>
+```
+
+# Education
+
+### B.S. Computer Science + B.S. Mathematics, Whitworth University (Spokane, WA): 2016 - 2020
+
+- GPA 3.935; one of two Outstanding Mathematics Majors in '20; Howard R. Gage Scholarship '17-'19
+- Team member, ACM-ICPC Division I Pacific Northwest site winners '18
+- Pine Codes Hackathon winner '19: built a cron job that automatically brewed coffee
+- Near Space Research Project '17: wrote all code for low-cost atmospheric ozone measurement
+- Varsity Men's Basketball '16-'18, competing in the NCAA D3 tournament both seasons
+- Re-founded and led the Chess Club as President '19-'20
+- Sports Events Coordinator '19-'20: ran student-government events w/ budgets up to $10k
+
+{{< include publications.qmd >}}
+
+# Conferences
+
+### PRESENTER - Unlikely success of the ExaSGD project, NLIT: 2024
+### HPSF Inaugural Meeting, CQC All-Hands: 2025
+### PEARC, PNNL Tech Fest, E3SM AM, STEP Town Hall, ECP AM, C2QA AM: 2021 - 2023
